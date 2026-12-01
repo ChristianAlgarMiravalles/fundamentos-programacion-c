@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+    char nombre[50];
+    printf("Introduce tu nombre: ");
+    fgets(nombre, sizeof(nombre), stdin);
+    int edad;
+    printf("Introduce tu edad: ");
+    scanf("%d", &edad);
+    if (edad >= 18) {
+        printf("Hola %s, eres mayor de edad.\n", nombre);
+    } else {
+        printf("Hola %s, eres menor de edad.\n", nombre);
+    }
+    return 0;
+}
+
+
