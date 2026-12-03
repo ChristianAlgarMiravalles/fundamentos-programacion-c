@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+    int num1, num2;
+    printf("Introduce dos números y sabrás si el primero divide al segundo: ");
+     scanf("%d", &num1);   
+     while (num1 ==0) {
+            printf("El primer número no puede ser cero.\n");
+            printf("Introduce el primer número: ");
+            scanf("%d", &num1);
+        }
+    scanf("%d", &num2);
+    if (num2 % num1 == 0)
+        printf("%d divide a %d.\n", num1, num2);
+    else
+        printf("%d no divide a %d.\n", num1, num2);
+
+return 0;   }
