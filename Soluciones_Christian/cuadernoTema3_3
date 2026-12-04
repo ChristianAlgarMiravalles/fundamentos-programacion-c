@@ -7,8 +7,8 @@ int main() {
     srand(time(NULL)); // Inicializa la semilla del generador de números aleatorios
     numSecreto = rand() % 100 + 1; 
     printf("Adivina el número secreto (entre 1 y 100): ");
-    scanf("%d", &numUsuario);
-        while (numUsuario != numSecreto && intentos < 10) {
+    scanf("%d", &numUsuario);//el programa no da pista en el primer intento porque está fuera del while
+        while (numUsuario != numSecreto && intentos < 10) { 
              printf("Intento %d de 10. Adivina el número secreto (entre 1 y 100): ", intentos + 1);
         scanf("%d", &numUsuario);
             intentos++;

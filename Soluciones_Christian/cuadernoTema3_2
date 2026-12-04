@@ -1,0 +1,13 @@
+//Programa indica si dos caracteres son iguales
+#include <stdio.h>
+int main() {
+    char char1, char2;
+    printf("Introduce dos caracteres y sabrás si son iguales: ");  
+    scanf(" %c", &char1);
+    scanf(" %c", &char2);
+    if (char1 == char2)
+        printf("Los caracteres son iguales.\n");
+    else
+        printf("Los caracteres no son iguales.\n");
+
+return 0;   }

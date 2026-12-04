@@ -1,3 +1,4 @@
+//Programa que determina si un número divide a otro
 #include <stdio.h>
 int main() {
     int num1, num2;
