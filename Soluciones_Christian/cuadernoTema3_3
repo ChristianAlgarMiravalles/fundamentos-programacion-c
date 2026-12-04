@@ -1,0 +1,31 @@
+//Programa de adivinanza de un número secreto
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+int main() {
+    int intentos=0, numSecreto, numUsuario;
+    srand(time(NULL)); // Inicializa la semilla del generador de números aleatorios
+    numSecreto = rand() % 100 + 1; 
+    printf("Adivina el número secreto (entre 1 y 100): ");
+    scanf("%d", &numUsuario);
+        while (numUsuario != numSecreto && intentos < 10) {
+             printf("Intento %d de 10. Adivina el número secreto (entre 1 y 100): ", intentos + 1);
+        scanf("%d", &numUsuario);
+            intentos++;
+               if (numUsuario < numSecreto) {
+            printf("El número secreto es mayor.\n");
+        }
+        else if (numUsuario > numSecreto) {
+            printf("El número secreto es menor.\n");
+        }
+    }
+
+    if (numUsuario == numSecreto) {
+        printf("¡Has adivinado el número secreto en %d intentos!\n", intentos);
+    }
+    else {
+        printf("Has alcanzado el número máximo de intentos. El número secreto era: %d\n", numSecreto);
+    }
+
+    return 0;
+}
