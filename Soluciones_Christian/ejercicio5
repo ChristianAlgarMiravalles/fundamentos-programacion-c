@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main() {
+    int numero; 
+    printf("Bienvenido al juego de Piedra, Papel o Tijera.\n")
+    printf("Elige una opción\n")
+    printf("1. Piedra\n 2. Papel\n 3. Tijera")
+   
+    scanf (%d, &numero)
+    
+}
