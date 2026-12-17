@@ -1,10 +1,51 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
 int main() {
-    int numero; 
-    printf("Bienvenido al juego de Piedra, Papel o Tijera.\n")
-    printf("Elige una opción\n")
-    printf("1. Piedra\n 2. Papel\n 3. Tijera")
-   
-    scanf (%d, &numero)
+    int numero;
+    int maquina; 
+srand(time(NULL));
+
+   do {
+    printf("Bienvenido al juego de Piedra, Papel o Tijera.\n");
+    printf("Elige una opción:\n");
+    printf("1. Piedra\n2. Papel\n3. Tijera\n");
+
+    scanf("%d", &numero);
+
+    if (numero != 1 && numero != 2 && numero != 3) {
+        printf("Respuesta no válida, introduce otro número.\n");
+    }
+
+} while (numero != 1 && numero != 2 && numero != 3);
+         
+ 
+
+    maquina=rand() % 3 + 1;
+    printf("La maquina ha elegido: %d\n", maquina);
+    printf("Tu has elegido: %d\n", numero);
     
+    if (numero == maquina){
+    printf ("EMPATE.");
+    }
+        else if (numero == 1 && maquina == 3){
+        printf("La piedra le gana a la tijera. \n Has ganado");
+        }
+        else if (numero == 1 && maquina == 2){
+        printf ("El papel le gana a la piedra.\n Has perdido");
+        }
+        else if (numero == 2 && maquina == 1){
+        printf ("El papel le gana a la piedra. \n Has ganado.");
+        }
+        else if (numero ==2 && maquina == 3){
+        printf ("La tijera le gana al papel. \n Has perdido");
+        }
+        else if (numero == 3 && maquina == 1){
+        printf ("La piedra le gana a la tijera.\n Has perdido");
+        }
+        else if (numero == 3 && maquina == 2){
+        printf ("La tijera le gana al papel. \n Has ganado");
+        }
+return 0;
 }
